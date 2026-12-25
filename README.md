@@ -12,7 +12,7 @@
 
 | 项 | 值 |
 | --- | --- |
-| 版本 | 以构建时 versionName 为准（当前 v1.5.6 / versionCode 36） |
+| 版本 | 见 [Releases 页面](../../releases/tag/latest) 的标题与更新说明（自动同步每次提交的说明） |
 | 大小 | 约 5.5 MB |
 | 最低系统 | Android 7.0（minSdk 24） |
 | 签名 | debug 签名，可直接安装体验 |
